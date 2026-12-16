@@ -16,3 +16,6 @@ The intended editor workflow is to analyse level colours and block styles, choos
 This prototype does not yet hook the editor, inspect live level objects, display an in-game panel, recognise block shapes, or place decorations. A successful compile only verifies the project bootstrap; the actual editor features still need implementation and testing.
 
 Do not install any package unless the GitHub Actions run succeeds and produces a .geode artifact. Back up your Geometry Dash save before testing experimental mods.
+
+
+Build workflow trigger commit.
