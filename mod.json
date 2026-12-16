@@ -1,0 +1,12 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "gd.smartdecorator",
+  "name": "Smart Decorator",
+  "version": "0.1.0",
+  "developer": "Smart Decorator Project",
+  "description": "Geometry Dash editor decoration assistant prototype with palette analysis and matching decoration suggestions.",
+  "dependencies": {}
+}
